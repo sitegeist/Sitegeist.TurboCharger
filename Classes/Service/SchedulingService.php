@@ -3,7 +3,6 @@ declare(strict_types=1);
 
 namespace Sitegeist\TurboCharger\Service;
 
-use GuzzleHttp\Psr7\ServerRequest;
 use Neos\ContentRepository\Domain\Model\NodeInterface;
 use Neos\ContentRepository\Domain\Model\Workspace;
 use Neos\Flow\Annotations as Flow;
@@ -12,7 +11,6 @@ use Neos\Flow\Http\HttpRequestHandlerInterface;
 use Neos\Flow\Mvc\ActionRequest;
 use Neos\Flow\Mvc\Routing\UriBuilder;
 use Psr\Http\Message\UriInterface;
-use Psr\Log\LoggerInterface;
 use Neos\Neos\Controller\CreateContentContextTrait;
 use Sitegeist\TurboCharger\Http\HttpRequestHandler;
 
@@ -93,7 +91,7 @@ class SchedulingService
         }
     }
 
-    public function allObjectsPersisted(): void
+    public function scheduleModifiedUriForRefresh(): void
     {
         if ($this->enabled === false) {
             return;

@@ -5,8 +5,6 @@ namespace Sitegeist\TurboCharger\Service;
 
 use Neos\Flow\Annotations as Flow;
 use Flowpack\JobQueue\Common\Annotations as Job;
-use GuzzleHttp\Psr7\ServerRequest;
-use GuzzleHttp\Psr7\Uri;
 use Psr\Log\LoggerInterface;
 use Sitegeist\TurboCharger\Http\HttpRequestHandler;
 

@@ -16,6 +16,5 @@ class Package extends BasePackage
     {
         $dispatcher = $bootstrap->getSignalSlotDispatcher();
         $dispatcher->connect(Workspace::class, 'afterNodePublishing', SchedulingService::class, 'afterNodePublishing');
-        $dispatcher->connect(PersistenceManager::class, 'allObjectsPersisted', SchedulingService::class, 'allObjectsPersisted');
     }
 }
